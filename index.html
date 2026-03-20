@@ -474,6 +474,9 @@ footer{
   border-radius: 100px; font-size: 13px; font-weight: 500; text-decoration: none;
 }
 
+/* HIDE MOBILE COMPONENTS ON DESKTOP */
+.mobile-links, .nav-overlay, .hamburger { display: none; }
+
 @media(max-width:900px){
   .mobile-cta.visible { display: flex; }
   nav{padding:16px 24px}
@@ -514,6 +517,7 @@ footer{
 
   /* SIDEBAR OVERLAY */
   .nav-overlay {
+    display: block;
     position: fixed; inset:0; background: rgba(61,42,48,0.2); backdrop-filter: blur(4px);
     opacity: 0; pointer-events: none; transition: opacity 0.4s; z-index: 240;
   }
